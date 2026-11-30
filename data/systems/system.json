@@ -1,0 +1,47 @@
+{
+  "systems": {
+    "PSF1": {
+      "betamin": [-3.141592653589793],
+      "betamax": [3.141592653589793],
+      "txmin": -1.0,
+      "txmax": 1.0,
+      "tzmin": -1.5,
+      "tzmax": 1.5,
+      "alphamin": [-3.141592653589793],
+      "alphamax": [3.141592653589793],
+      "omegalpha": 0.105,
+      "omegabeta": 0.209,
+      "v_x": 0.06,
+      "v_z": 0.06
+    },
+    "PSF2": {
+      "betamin": [-3.141592653589793],
+      "betamax": [3.141592653589793],
+      "txmin": -1.0,
+      "txmax": 1.0,
+      "tzmin": -1.5,
+      "tzmax": 1.5,
+      "alphamin": [-1.5707963267948966],
+      "alphamax": [3.141592653589793],
+      "omegalpha": 0.105,
+      "omegabeta": 0.209,
+      "v_x": 0.06,
+      "v_z": 0.06
+     },
+
+    "PSF3": {
+      "betamin": [-3.1416],
+      "betamax": [3.1416],
+      "txmin": -1,
+      "txmax": 1,
+      "tzmin": -1.5,
+      "tzmax": 1.5,
+      "alphamin": [0],
+      "alphamax": [3.1416],
+      "omegalpha": 0.105,
+      "omegabeta": 0.209,
+      "v_x": 0.06,
+      "v_z": 0.06
+      }
+    }
+}

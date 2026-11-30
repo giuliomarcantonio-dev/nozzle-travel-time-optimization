@@ -1,0 +1,12 @@
+SystemParameters (P)
+
+-System_name
+-couch_rotation_range
+-couch_rotation_speed
+-couch_translation_x_speed
+-couch_translation_z_speed
+-nozzle_rotation_speed
+-nozzle_rotaion_range
+-metric_default
+-nozzle_rotaion_range
+-nozzle_rotaion_range

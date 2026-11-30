@@ -1,0 +1,23 @@
+GTSP Istance
+
+formato interno : 
+- grafo NetworkX
+
+Nodo:
+
+- node_id
+-cluster
+- configurazioni
+- field_id
+
+
+Arco:
+
+- source
+- target
+- weight
+
+note:
+
+- il grafo rappresenta il problema di generalized TSP
+- I FORMATI tsp/atsp per i solver si generano on the fly

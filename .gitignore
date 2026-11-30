@@ -1,0 +1,57 @@
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# External solvers
+concorde/
+GLKH-1.1/
+vroom/
+
+# Experimental data
+/data/*
+
+# System configuration
+!/data/systems/
+/data/systems/*
+!/data/systems/system.json
+
+# Logs
+*.log
+log2.txt
+
+# Temporary files
+*.tmp
+*.bak
+
+# Sensitive information
+.env
+.env.*
+*.pem
+*.key
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+
+# Original local Conda environment
+/environment.yml
+
+
+# Local notes and experimental files
+/notes/
+/ATSP_trans.atsp
+/VROOMtest.json
+/vroom_output.json

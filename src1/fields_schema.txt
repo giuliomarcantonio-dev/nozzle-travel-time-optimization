@@ -1,0 +1,10 @@
+Fields (F)
+
+- fields : lista di field
+
+ogni field contiene:
+
+-id
+-V: vettore/direzione
+-T: parametri/traslazione
+
